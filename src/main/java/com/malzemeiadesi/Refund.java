@@ -36,7 +36,10 @@ public final class Refund {
         if (player.getRandom().nextDouble() < amount - count) count++;
         if (count > 0) {
             // Envanter doluysa eşya yere düşer
-            player.getInventory().placeItemBackInInventory(new ItemStack(material, count));
+                       net.minecraft.world.entity.item.ItemEntity drop = new net.minecraft.world.entity.item.ItemEntity(
+                    player.level(), player.getX(), player.getY(), player.getZ(), new ItemStack(material, count));
+            drop.setNoPickUpDelay();
+            player.level().addFreshEntity(drop);
         }
     }
 
