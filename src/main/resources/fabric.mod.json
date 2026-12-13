@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "malzemeiadesi",
+  "version": "${version}",
+  "name": "Malzeme İadesi",
+  "description": "Kırılan aletin ana malzemesinin bir kısmını geri verir.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.malzemeiadesi.MalzemeIadesi"] },
+  "mixins": ["malzemeiadesi.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~${mc}",
+    "java": ">=25"
+  }
+}
